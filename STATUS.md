@@ -12,7 +12,7 @@ Last updated: 2026-11-03 (docs setup session). Living snapshot; overwrite it. Th
 Nothing. No open feature work.
 
 ## Next steps
-- Merge or close three Dependabot branches: `Microsoft.NET.Test.Sdk` 18.10.1, `xunit` 2.9.3, `xunit.runner.visualstudio` 4.0.1. Owner approval needed; review release notes first.
+- DONE 2026-12-16: the three Dependabot test-package bumps were combined into one commit (fc9f4e1: Test.Sdk 18.13.0, xunit 2.9.3, runner 4.0.2; 337 of 337 tests pass) and pushed. The old Dependabot branches should close on their own.
 - Trial on the owner's real production server (probably Windows, run as the Emby tray app; see WORKSPACE.md).
 - Ideas not built: second lyrics source, genre rules, CSV export, shared tag-writer code with Tag Team.
 
